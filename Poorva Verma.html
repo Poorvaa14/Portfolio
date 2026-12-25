@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Poorva Verma — Data Analytics, Data Engineering and AI/ML portfolio.">
+<title>Poorva Verma | AI & Data</title>
+<style>
+:root{--bg:#f7f8fc;--paper:#fff;--ink:#172033;--muted:#68738a;--line:#e7eaf2;--violet:#6657df;--blue:#3b82f6;--lav:#eeebff;--shadow:0 18px 55px rgba(39,45,80,.08);--radius:23px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#eceaff 0,transparent 34%),radial-gradient(ellipse at 0% 35%,#e8f5ff 0,transparent 28%),var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.nav{position:sticky;top:12px;z-index:20;margin:12px auto 0;width:min(1120px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#ffffffd9;backdrop-filter:blur(18px);border:1px solid white;border-radius:18px;box-shadow:0 8px 30px #28325a14}.brand{font-weight:850;letter-spacing:-.05em}.brand span{color:var(--violet)}.navlinks{display:flex;gap:22px;align-items:center;font-size:13px;color:var(--muted);font-weight:650}.navlinks a:hover{color:var(--violet)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:13px;background:var(--ink);color:white;font-weight:700;font-size:13px;border:1px solid var(--ink);transition:.2s}.btn:hover,.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 25px #17203322}.btn.secondary{background:white;color:var(--ink);border-color:var(--line)}.menu{display:none;background:white;border:1px solid var(--line);padding:8px 11px;border-radius:10px;font-size:20px}
+.hero{padding:82px 0 52px;display:grid;grid-template-columns:1.35fr .65fr;gap:34px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:7px 11px;border-radius:99px;font-size:12px;font-weight:750;color:#4d5870}.dot{width:8px;height:8px;background:#20b981;border-radius:50%;box-shadow:0 0 0 4px #20b98122}.hero h1{font-size:clamp(46px,7vw,82px);line-height:.98;letter-spacing:-.075em;margin:22px 0 18px}.gradient{background:linear-gradient(100deg,#6255d9,#397de4 65%,#20a88b);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:650px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.mini-meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:12px}.orb-card{min-height:340px;position:relative;overflow:hidden;border-radius:30px;background:linear-gradient(145deg,#e9e7ff,#e4f4ff 60%,#e2f8f1);border:1px solid white;box-shadow:var(--shadow);display:grid;place-items:center}.orb{width:205px;height:205px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0 4%,#dcd8ff 12%,#9289eb 38%,#5e5ad0 68%,#383b91 100%);box-shadow:inset -22px -18px 35px #292b7a66,0 35px 65px #5f59c044;position:relative;animation:float 6s ease-in-out infinite}.orb:after{content:"";position:absolute;width:285px;height:70px;border:2px solid #766fe0aa;border-radius:50%;left:-40px;top:68px;transform:rotate(-24deg)}.orbit{position:absolute;width:280px;height:280px;border:1px dashed #8e8ae077;border-radius:50%;animation:spin 28s linear infinite}.orbit:before{content:"✦";position:absolute;top:28px;right:35px;color:#5b58c9;font-size:22px}.float-tag{position:absolute;background:white;border:1px solid white;border-radius:13px;padding:9px 12px;font-size:11px;font-weight:800;box-shadow:0 10px 25px #3332}.tag1{top:40px;left:22px}.tag2{right:18px;bottom:52px}.tag3{left:25px;bottom:30px}@keyframes float{50%{transform:translateY(-12px)}}@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:48px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--violet);font-weight:850}.section-head h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.055em;margin:5px 0 0}.sub{color:var(--muted);max-width:560px;font-size:14px}.grid{display:grid;gap:16px}.about-grid{grid-template-columns:1.2fr .8fr}.card{background:#ffffffdf;border:1px solid white;border-radius:var(--radius);padding:23px;box-shadow:var(--shadow)}.card h3{margin:0 0 10px;font-size:18px;letter-spacing:-.03em}.card p{color:var(--muted);font-size:14px;margin:0 0 12px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chip{font-size:11px;font-weight:750;padding:7px 10px;border-radius:99px;background:#f0efff;color:#5448b9}.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.fact{background:#f8f9fd;border:1px solid var(--line);padding:13px;border-radius:15px}.fact b{display:block;font-size:13px}.fact small{color:var(--muted)}.skills{grid-template-columns:repeat(4,1fr)}.skill-card{min-height:165px}.skill-icon{width:38px;height:38px;border-radius:12px;background:var(--lav);display:grid;place-items:center;font-size:19px;margin-bottom:13px}.skill-card:nth-child(2) .skill-icon{background:#e5f3ff}.skill-card:nth-child(3) .skill-icon{background:#e1f7ee}.skill-card:nth-child(4) .skill-icon{background:#fff1df}.skill-card h3{font-size:15px}.skill-card p{font-size:12px}.projects{grid-template-columns:repeat(2,1fr)}.project{display:flex;flex-direction:column;min-height:260px;transition:transform .18s ease}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.project-no{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.12em}.project-icon{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#eeeaff,#e8f5ff);display:grid;place-items:center;font-size:20px}.project h3{font-size:20px}.project p{flex:1}.project a{font-size:12px;font-weight:800;color:var(--violet)}.project a:hover{text-decoration:underline}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{border-left:2px solid #d8d4ff;padding:4px 0 4px 18px}.step small{color:var(--violet);font-weight:800;font-size:11px}.step h3{font-size:15px;margin:6px 0}.step p{font-size:13px;color:var(--muted);margin:0}.certs{grid-template-columns:repeat(3,1fr)}.cert a{color:var(--violet);font-weight:800;font-size:12px}.contact{background:linear-gradient(120deg,#25234f,#3d4d91);color:white;border-radius:30px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px;box-shadow:0 22px 55px #34346a33}.contact p{color:#d5d8f0;margin:6px 0 0}.contact .btn{background:white;color:#29294e;border-color:white}.contact-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}.contact-links a{font-size:13px;color:white;border-bottom:1px solid #ffffff66}.footer{padding:28px 0 40px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}.terminal{font:12px ui-monospace,monospace;color:#5b6380;background:#f7f8ff;border:1px solid var(--line);padding:12px 14px;border-radius:13px;margin-top:17px}.terminal b{color:#5c50c9}.cursor{display:inline-block;width:7px;height:13px;background:var(--violet);vertical-align:-2px;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+
+/* Custom cursor and trailing particles */
+@media (pointer:fine) {
+  *, *::before, *::after { cursor:none !important; }
+  .custom-cursor { position:fixed; left:0; top:0; width:25px; height:25px; pointer-events:none; z-index:1000; transform:translate(-50%,-50%); display:grid;place-items:center;color:#9b75ff;font-size:29px;line-height:1;text-shadow:0 0 7px #c2a7ff,0 0 16px #9b75ff,0 0 30px #7852ff;transition:transform .18s ease,font-size .18s ease,color .18s ease; }
+  .custom-cursor::before { content:'✦'; }
+  .custom-cursor.hovering { font-size:38px;transform:translate(-50%,-50%) rotate(18deg);color:#b18cff; }
+  body.dark .custom-cursor { color:#b995ff;text-shadow:0 0 8px #e3d5ff,0 0 18px #a982ff,0 0 34px #754dff; }
+}
+.cursor-trail { position:fixed; left:0; top:0; width:32px; height:32px; display:grid; place-items:center; pointer-events:none; z-index:999; color:#a982ff; font-size:29px; line-height:1; text-shadow:0 0 5px #fff,0 0 11px #d5c2ff,0 0 22px #a982ff,0 0 38px #7044ff; transform:translate(-50%,-50%); animation:trailFade 2.6s cubic-bezier(.2,.7,.3,1) forwards; }
+.cursor-trail::before { content:'✦'; }
+.cursor-trail::after { content:'✧  ·  ✧';position:absolute;left:15px;top:-9px;font-size:15px;letter-spacing:2px;color:#d9c5ff;text-shadow:0 0 8px #fff,0 0 17px #a982ff,0 0 27px #7044ff;animation:twinkle .42s ease-in-out infinite alternate;white-space:nowrap; }
+@keyframes twinkle {from{opacity:.25;scale:.55}to{opacity:1;scale:1.2}}
+@keyframes trailFade { 0%{opacity:0;transform:translate(-50%,-50%) scale(.25) rotate(-35deg)} 10%{opacity:1} 55%{opacity:.95} 100%{opacity:0;transform:translate(-50%,-50%) scale(.05) rotate(145deg)} }
+@media (pointer:coarse) { .custom-cursor,.cursor-trail {display:none!important} }
+@media (prefers-reduced-motion:reduce) { .cursor-trail {animation-duration:.2s} }
+
+/* AI solar system: technologies orbit the central AI core */
+.orb-card{isolation:isolate;min-height:390px}
+.solar-system{position:relative;width:340px;height:340px;max-width:94%;display:grid;place-items:center}
+.ai-core{position:relative;z-index:8;width:116px;height:116px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 32% 25%,#fff 0,#dcd7ff 17%,#9486ef 53%,#5148bd 100%);box-shadow:inset -12px -12px 25px #292b7a55,0 0 0 10px #ffffff55,0 0 55px #7769e999;color:white;animation:corePulse 4s ease-in-out infinite}
+.ai-core strong{font-size:40px;line-height:1;letter-spacing:-.08em}
+.orbit-path{position:absolute;left:50%;top:50%;border:1px solid #8179d966;border-radius:50%;transform:translate(-50%,-50%)}
+.orbit-path.one{width:175px;height:175px}
+.orbit-path.two{width:255px;height:255px;border-style:dashed;border-color:#579ac477}
+.orbit-path.three{width:330px;height:330px;border-color:#8179d944}
+.planet-track{position:absolute;inset:0;animation:planetSpin var(--speed,16s) linear infinite;transform-origin:50% 50%}
+.planet{position:absolute;top:50%;left:50%;width:43px;height:43px;margin:-21.5px;border-radius:50%;display:grid;place-items:center;padding:0 5px;background:linear-gradient(145deg,#fff,#e5e2ff);color:#5148bd;border:1px solid #ffffffd9;box-shadow:0 5px 17px #25244c30;font-size:10px;font-weight:900;letter-spacing:-.03em;white-space:nowrap}
+.planet.p-python{transform:rotate(0deg) translateX(87px) rotate(0deg)}
+.planet.p-sql{transform:rotate(180deg) translateX(87px) rotate(-180deg)}
+.planet.p-ml{transform:rotate(45deg) translateX(127px) rotate(-45deg);background:#e3f3ff;color:#236da7}
+.planet.p-kafka{transform:rotate(225deg) translateX(127px) rotate(-225deg);background:#fff0df;color:#a65a19}
+.planet.p-aws{transform:rotate(0deg) translateX(165px);background:#fff0d9;color:#a45b0b}
+.planet.p-bigdata{transform:rotate(120deg) translateX(165px) rotate(-120deg);background:#e2f7ec;color:#147a56;width:58px}
+.planet.p-tf{transform:rotate(240deg) translateX(165px) rotate(-240deg);background:#f1eaff;color:#7046aa}
+@keyframes planetSpin{to{transform:rotate(360deg)}}
+@keyframes corePulse{50%{box-shadow:inset -12px -12px 25px #292b7a55,0 0 0 14px #ffffff45,0 0 68px #7769e9aa;scale:1.035}}
+/* Light/dark theme */
+.theme-toggle {display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:9px 11px;font:700 12px inherit;cursor:pointer;transition:.2s}
+.theme-toggle:hover {transform:translateY(-2px);border-color:var(--violet)}
+#themeIcon {font-size:16px;line-height:1}
+body.dark {--bg:#101321;--paper:#191e30;--ink:#edf0ff;--muted:#a5aec5;--line:#30374e;--lav:#28264c;--shadow:0 18px 55px #0005;background:radial-gradient(ellipse at 85% 0%,#29244d 0,transparent 34%),radial-gradient(ellipse at 0% 35%,#172c43 0,transparent 28%),var(--bg);color:var(--ink)}
+body.dark .nav,body.dark .card,body.dark .theme-toggle {background:#191e30e8;border-color:#343a52;color:var(--ink)}
+.nav .nav-cta{background:#172033;color:#fff;border-color:#172033;box-shadow:0 6px 18px #17203318}
+.nav .nav-cta:hover{background:#6657df;border-color:#6657df;color:#fff}
+body.dark .nav .nav-cta{background:linear-gradient(110deg,#7163e8,#4b83e8);color:#fff;border-color:#8176ef;box-shadow:0 8px 22px #6257d044}
+body.dark .nav .nav-cta:hover{background:linear-gradient(110deg,#8174f5,#5a91f2);border-color:#a69cff}
+
+body.dark .navlinks,body.dark .sub,body.dark .card p,body.dark .mini-meta,body.dark .footer {color:var(--muted)}
+body.dark .eyebrow,body.dark .float-tag,body.dark .btn.secondary {background:#222941;border-color:#3a4260;color:var(--ink)}
+body.dark .fact,body.dark .terminal {background:#141a2a;border-color:#343a52;color:#b8c2dc}
+body.dark .chip {background:#2a2850;color:#c7c0ff}
+body.dark .orb-card {background:linear-gradient(145deg,#252347,#1c344b 60%,#183c39);border-color:#343a52}
+body.dark .tech-node {background:#252b43;color:#d4d8ff;border-color:#454d70}
+body.dark .node-ml {background:#1b344a;color:#9bd3ff}body.dark .node-data{background:#17392f;color:#8ce0bd}body.dark .node-kafka{background:#49301f;color:#ffd1a3}
+body.dark .project-icon,.dark .skill-icon {background:#292b4d}
+body.dark .hero-actions .btn:not(.secondary){background:linear-gradient(110deg,#7163e8,#4b83e8);color:#fff;border-color:#8176ef;box-shadow:0 8px 22px #6257d044}
+body.dark .hero-actions .btn:not(.secondary):hover{background:linear-gradient(110deg,#8174f5,#5a91f2)}
+body.dark .contact {box-shadow:0 22px 55px #0005}
+body.dark .navlinks.open {background:#191e30}
+
+.skills .skill-card{background:var(--paper);border:1px solid var(--line);color:var(--ink);transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.skills .skill-card:hover{transform:translateY(-4px);border-color:#aaa1f5}
+.skills .skill-card h3{color:var(--ink)}
+.skills .skill-card p{color:var(--muted)}
+.skills .skill-icon{color:#5148bd;background:#eeebff}
+.skills .skill-card:nth-child(2) .skill-icon{background:#e5f3ff;color:#2874b8}
+.skills .skill-card:nth-child(3) .skill-icon{background:#e1f7ee;color:#16835e}
+.skills .skill-card:nth-child(4) .skill-icon{background:#fff1df;color:#a65a19}
+body.dark .skills .skill-card{background:#191e30;border-color:#343a52;color:#edf0ff;box-shadow:0 18px 45px #0003}
+body.dark .skills .skill-card h3{color:#f0f2ff}
+body.dark .skills .skill-card p{color:#b2bbd2}
+body.dark .skills .skill-icon{background:#29264d;color:#c7c0ff}
+body.dark .skills .skill-card:nth-child(2) .skill-icon{background:#1b344a;color:#9bd3ff}
+body.dark .skills .skill-card:nth-child(3) .skill-icon{background:#17392f;color:#8ce0bd}
+body.dark .skills .skill-card:nth-child(4) .skill-icon{background:#49301f;color:#ffd1a3}
+body.dark .skills .chip{background:#2a2850;color:#d1ccff}
+
+@media(max-width:800px){.theme-toggle{margin-left:auto;margin-right:9px}.theme-label{display:none}}
+@media(max-width:560px){.solar-system{transform:scale(.82)}.orb-card{overflow:hidden}}
+
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px}.orb-card{min-height:260px}.skills{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:60px;left:0;right:0;background:white;padding:18px;border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.projects,.certs{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.card{padding:18px}.section-head{display:block}.hero h1{font-size:54px}.orb-card{min-height:240px}.footer{flex-direction:column}}
+
+
+
+/* Keep the meteor canvas behind the complete page, not over the content. */
+body{position:relative;isolation:isolate}
+.nav,main,footer{position:relative;z-index:1}
+.custom-cursor{z-index:1000}
+
+/* Occasional meteor shower: enabled only while dark theme is active. */
+.meteor-layer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;opacity:1;isolation:isolate}
+.meteor{position:absolute;width:2px;height:120px;border-radius:999px;background:linear-gradient(to bottom,rgba(255,255,255,0),rgba(191,183,255,.95),#fff);box-shadow:0 0 9px #a99fff,0 0 20px #8275ff;transform:rotate(42deg);transform-origin:top center;animation:meteorFall 1.65s ease-in forwards}
+@keyframes meteorFall{0%{opacity:0;transform:translate3d(0,0,0) rotate(42deg)}8%{opacity:1}75%{opacity:.9}100%{opacity:0;transform:translate3d(-420px,560px,0) rotate(42deg)}}
+body:not(.dark) .meteor-layer{display:none}body.dark .meteor-layer{display:block}
+@media(prefers-reduced-motion:reduce){.meteor{animation-duration:.5s}}
+
+</style>
+</head>
+<body>
+<div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+<div class="meteor-layer" id="meteorLayer" aria-hidden="true"></div>
+<nav class="nav"><a class="brand" href="#home">PV<span>.</span></a><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle light/dark theme"><span id="themeIcon">☾</span><span class="theme-label">Dark mode</span></button><a class="nav-cta" href="mailto:poorvaverma123@gmail.com">Let's connect ↗</a><button class="menu" id="menu" aria-label="Open navigation">☰</button></nav>
+<main>
+<header class="wrap hero" id="home"><div><div class="eyebrow"><span class="dot"></span> Open to Data & AI/ML opportunities</div><h1>Hi, I'm<br><span class="gradient">Poorva Verma.</span></h1><p class="lead">I turn data into insight and ideas into intelligent solutions — exploring the intersection of Data Analytics, Data Engineering and AI/ML.</p><div class="hero-actions"><a class="btn" href="#projects">Explore my work ↗</a><a class="btn secondary" href="https://drive.google.com/file/d/1rfprNzCclWDxIJ7Bg7dFfkaOCa-uunI5/view?usp=sharing" target="_blank" rel="noopener">View resume ↓</a></div><div class="mini-meta"><span>⌁ India</span><span>✉ poorvaverma123@gmail.com</span><span>◉ Hindi · English</span></div><div class="terminal"><b>poorva@portfolio:~$</b> whoami<br>AI • Data • Curiosity • Continuous learning <span class="cursor"></span></div></div><div class="orb-card" aria-label="AI at the center, with Python, SQL, Machine Learning, Kafka, AWS, Big Data and TensorFlow orbiting like planets">
+  <div class="solar-system">
+    <div class="orbit-path one"></div><div class="orbit-path two"></div><div class="orbit-path three"></div>
+    <div class="ai-core"><strong>AI</strong></div>
+    <div class="planet-track" style="--speed:13s"><span class="planet p-python">Python</span><span class="planet p-sql">SQL</span></div>
+    <div class="planet-track" style="--speed:19s"><span class="planet p-ml">ML</span><span class="planet p-kafka">Kafka</span></div>
+    <div class="planet-track" style="--speed:27s"><span class="planet p-aws">AWS</span><span class="planet p-bigdata">BIG DATA</span><span class="planet p-tf">TensorFlow</span></div>
+  </div>
+</div></header>
+<section class="wrap reveal" id="about"><div class="section-head"><div><div class="kicker">01 / About me</div><h2>Curious by nature.<br><span class="gradient">Analytical by design.</span></h2></div><p class="sub">A little about the person behind the projects.</p></div><div class="grid about-grid"><article class="card"><h3>Hello, I'm Poorva 👋</h3><p>I am a B.Tech Honours graduate in Computer Science and Engineering (Artificial Intelligence). I’m interested in both the intelligence built from data and the engineering that makes data useful — from designing reliable data workflows and analytics pipelines to developing machine learning and AI solutions.</p><p>My work and learning span Data Analytics, Data Engineering, Artificial Intelligence and Machine Learning. I enjoy preparing and validating data, exploring patterns, building data workflows, and experimenting with predictive and generative models. My projects include PPG-based estimation, e-commerce transaction analysis, GANs, blockchain-based audit trails and lending-risk analysis.</p><p>I'm continuing to strengthen my engineering foundations through hands-on learning, including postgraduate training in Big Data Analytics at CDAC. I'm looking for opportunities where I can contribute, learn from a team and turn complex data into useful outcomes.</p><div class="chips"><span class="chip">Analytical thinking</span><span class="chip">Problem solving</span><span class="chip">Team collaboration</span><span class="chip">Continuous learning</span></div></article><aside class="card"><h3>Quick snapshot</h3><div class="facts"><div class="fact"><b>B.Tech (Hons.)</b><small>CSE · Artificial Intelligence</small></div><div class="fact"><b>PGCPBDA</b><small>CDAC · Big Data Analytics</small></div><div class="fact"><b>Focus</b><small>Data · AI/ML</small></div><div class="fact"><b>Languages</b><small>Hindi · English</small></div></div><div class="chips"><span class="chip">CSVTU</span><span class="chip">CDAC Kharghar</span></div></aside></div></section>
+<section class="wrap reveal" id="skills"><div class="section-head"><div><div class="kicker">02 / Toolkit</div><h2>stack.scan()</h2></div><p class="sub">Tools and working practices I use to explore, analyze and build.</p></div><div class="grid skills"><article class="card skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Python · SQL</p><div class="chips"><span class="chip">Logic</span><span class="chip">Scripting</span></div></article><article class="card skill-card"><div class="skill-icon">▦</div><h3>Data & BI</h3><p>Power BI · Excel · Pandas · Data Cleaning & Validation · Dashboard Development</p></article><article class="card skill-card"><div class="skill-icon">⌁</div><h3>ML & Pipelines</h3><p>Scikit-learn · XGBoost · TensorFlow · Streamlit · Apache Kafka</p></article><article class="card skill-card"><div class="skill-icon">✧</div><h3>Ways of working</h3><p>Analytical thinking · Problem solving · QA · Collaboration · Communication · Time management · Attention to detail</p></article></div></section>
+<section class="wrap reveal" id="projects"><div class="section-head"><div><div class="kicker">03 / Selected work</div><h2>projects.explore()</h2></div><p class="sub">A selection of projects across machine learning, analytics, software and trustworthy data systems.</p></div><div class="grid projects">
+<article class="card project"><div class="project-top"><span class="project-no">PROJECT 01 · MACHINE LEARNING</span><span class="project-icon">♥</span></div><h3>Non-Invasive Glucose Estimation</h3><p>Exploring PPG signals and machine learning techniques for non-invasive glucose estimation.</p><div class="chips"><span class="chip">Python</span><span class="chip">PPG</span><span class="chip">Machine Learning</span></div><a href="https://github.com/Poorvaa14/Non-Invasive-Glucose-Estimation-Using-PPG-Signals-and-Machine-Learning" target="_blank" rel="noopener">View repository ↗</a></article>
+<article class="card project"><div class="project-top"><span class="project-no">PROJECT 02 · DATA ANALYTICS</span><span class="project-icon">📊</span></div><h3>Indian E-commerce Transaction Analysis</h3><p>Analyzing transaction data to uncover patterns, summarize performance and support data-driven decisions.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Analytics</span></div><a href="https://github.com/Poorvaa14/Indian-ecommerce-transaction-analysis-" target="_blank" rel="noopener">View repository ↗</a></article>
+<article class="card project"><div class="project-top"><span class="project-no">PROJECT 03 · GENERATIVE AI</span><span class="project-icon">◈</span></div><h3>Vanilla GAN — MNIST</h3><p>Implementing a Generative Adversarial Network to learn data distributions and generate handwritten-digit-like images.</p><div class="chips"><span class="chip">Python</span><span class="chip">GAN</span><span class="chip">Deep Learning</span></div><a href="https://github.com/Poorvaa14/Generative-Adversarial-Network-GAN-Vanilla---MNIST" target="_blank" rel="noopener">View repository ↗</a></article>
+<article class="card project"><div class="project-top"><span class="project-no">PROJECT 04 · BLOCKCHAIN</span><span class="project-icon">⛓</span></div><h3>Blockchain-Based Tamper-Proof Audit Layer</h3><p>Exploring blockchain concepts to support tamper-evident audit records and data integrity.</p><div class="chips"><span class="chip">Blockchain</span><span class="chip">Audit</span><span class="chip">Data Integrity</span></div><a href="https://github.com/Poorvaa14/Blockchain-Based-Tamper-Proof-Audit-Layer" target="_blank" rel="noopener">View repository ↗</a></article>
+<article class="card project"><div class="project-top"><span class="project-no">PROJECT 05 · SOFTWARE</span><span class="project-icon">🏦</span></div><h3>Banking System</h3><p>A software project focused on core banking-system workflows and structured application logic.</p><div class="chips"><span class="chip">Programming</span><span class="chip">Application Logic</span></div><a href="https://github.com/Poorvaa14/Banking-System" target="_blank" rel="noopener">View repository ↗</a></article>
+<article class="card project"><div class="project-top"><span class="project-no">PROJECT 06 · RISK ANALYTICS</span><span class="project-icon">◉</span></div><h3>Consumer Lending Risk — EDA</h3><p>Exploratory data analysis of consumer lending risk, examining dataset characteristics and patterns.</p><div class="chips"><span class="chip">Python</span><span class="chip">EDA</span><span class="chip">Risk Analytics</span></div><a href="https://github.com/Poorvaa14/Consumer_Lending_Risk_EDA" target="_blank" rel="noopener">View repository ↗</a></article></div><p style="text-align:center;margin-top:22px"><a class="btn secondary" href="https://github.com/Poorvaa14" target="_blank" rel="noopener">Explore all GitHub projects ↗</a></p></section>
+<section class="wrap reveal" id="journey"><div class="section-head"><div><div class="kicker">04 / Journey</div><h2>learning.log()</h2></div><p class="sub">The academic and professional milestones shaping my path.</p></div><div class="card"><div class="timeline"><div class="step"><small>EDUCATION</small><h3>B.Tech (Hons.) — CSE, Artificial Intelligence</h3><p>Chhattisgarh Swami Vivekanand Technical University (CSVTU).</p></div><div class="step"><small>POSTGRADUATE TRAINING</small><h3>PGCPBDA — CDAC</h3><p>Post Graduate Certificate Programme in Big Data Analytics, CDAC Kharghar.</p></div><div class="step"><small>EARLIER EDUCATION</small><h3>HSC — Physics, Chemistry & Mathematics</h3><p>Higher Secondary education with PCM.</p></div></div></div><div class="grid certs" style="margin-top:16px"><article class="card cert"><h3>Certification 01</h3><p>Professional certification document.</p><a href="https://drive.google.com/file/d/1wNyl7mJZ_LpLh-RZ2rv_qNBC0EB9dFlA/view?usp=sharing" target="_blank" rel="noopener">View certificate ↗</a></article><article class="card cert"><h3>Certification 02</h3><p>Professional certification document.</p><a href="https://drive.google.com/file/d/14Tq76ZJdG44Yf4pGz8NqyXx54MdcwUIJ/view?usp=sharing" target="_blank" rel="noopener">View certificate ↗</a></article><article class="card cert"><h3>Certification 03</h3><p>Professional certification document.</p><a href="https://drive.google.com/file/d/1hW4I5uO4i0QZXKlS4pKPK3EC6VJvxVYj/view?usp=sharing" target="_blank" rel="noopener">View certificate ↗</a></article></div></section>
+<section class="wrap reveal" id="contact"><div class="contact"><div><div class="kicker" style="color:#b9b4ff">05 / Let's connect</div><h2 style="font-size:clamp(28px,4vw,42px);letter-spacing:-.05em;margin:8px 0">Have a data challenge<br>or an opportunity?</h2><p>I'm looking for Data, Data Engineering and AI/ML roles. Let's talk.</p><div class="contact-links"><a href="mailto:poorvaverma123@gmail.com">Email</a><a href="tel:+917987324733">Call</a><a href="https://linkedin.com/in/poorva-verma14" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Poorvaa14" target="_blank" rel="noopener">GitHub</a></div></div><a class="btn" href="mailto:poorvaverma123@gmail.com">Say hello ↗</a></div></section>
+</main><footer class="wrap footer"><span>© <span id="year"></span> Poorva Verma. Built with curiosity and code.</span><span>AI · Data · Engineering</span></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+
+// Respect the visitor's saved theme choice; default to the requested light theme.
+const themeToggle=document.getElementById('themeToggle'),themeIcon=document.getElementById('themeIcon');
+function applyTheme(dark){document.body.classList.toggle('dark',dark);themeIcon.textContent=dark?'☀':'☾';themeToggle.querySelector('.theme-label').textContent=dark?'Light mode':'Dark mode';themeToggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');}
+const savedTheme=localStorage.getItem('poorva-theme');applyTheme(savedTheme===null?true:savedTheme==='dark');
+themeToggle.addEventListener('click',()=>{const dark=!document.body.classList.contains('dark');applyTheme(dark);localStorage.setItem('poorva-theme',dark?'dark':'light');});
+
+// Custom pointer with a fading particle trail on mouse/trackpad devices.
+const cursor=document.getElementById('customCursor');let lastTrail=0;
+window.addEventListener('pointermove',e=>{
+  if(e.pointerType==='touch'||!window.matchMedia('(pointer:fine)').matches)return;
+  cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';
+  const now=performance.now();
+  if(now-lastTrail>7){
+    const dot=document.createElement('span');dot.className='cursor-trail';
+    const spread=18;
+    dot.style.left=(e.clientX+(Math.random()-.5)*spread*2)+'px';
+    dot.style.top=(e.clientY+(Math.random()-.5)*spread*2)+'px';
+    dot.style.fontSize=(23+Math.random()*14)+'px';
+    dot.style.filter='drop-shadow(0 0 '+(8+Math.random()*13)+'px #a982ff)';
+    document.body.appendChild(dot);
+    dot.addEventListener('animationend',()=>dot.remove(),{once:true});
+    lastTrail=now;
+  }
+});
+document.querySelectorAll('a,button,.project').forEach(el=>{
+  el.addEventListener('pointerenter',()=>cursor.classList.add('hovering'));
+  el.addEventListener('pointerleave',()=>cursor.classList.remove('hovering'));
+});
+
+
+
+// Scroll-triggered meteor shower: meteors appear as the visitor scrolls down,
+// and remain exclusive to dark mode.
+const meteorLayer=document.getElementById('meteorLayer');
+let lastScrollY=window.scrollY;
+let scrollDistanceForMeteors=0;
+function spawnScrollMeteors(count=3){
+  if(!document.body.classList.contains('dark'))return;
+  for(let i=0;i<count;i++){
+    window.setTimeout(()=>{
+      if(!document.body.classList.contains('dark'))return;
+      const meteor=document.createElement('span');
+      meteor.className='meteor';
+      meteor.style.left=(28+Math.random()*78)+'%';
+      meteor.style.top=(-18+Math.random()*28)+'%';
+      meteor.style.animationDuration=(1.25+Math.random()*.85)+'s';
+      meteorLayer.appendChild(meteor);
+      meteor.addEventListener('animationend',()=>meteor.remove(),{once:true});
+    },i*95);
+  }
+}
+window.addEventListener('scroll',()=>{
+  const currentY=window.scrollY;
+  const downwardDistance=currentY-lastScrollY;
+  lastScrollY=currentY;
+  if(downwardDistance<=0||!document.body.classList.contains('dark'))return;
+  scrollDistanceForMeteors+=downwardDistance;
+  // A small meteor burst for each ~180px of downward scrolling.
+  while(scrollDistanceForMeteors>=180){
+    scrollDistanceForMeteors-=180;
+    spawnScrollMeteors(3);
+  }
+},{passive:true});
+
+// Reveal sections as they enter the viewport.
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// Gentle 3D tilt on project cards.
+document.querySelectorAll('.project').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateY(${x*3}deg) rotateX(${-y*3}deg) translateY(-2px)`});card.addEventListener('pointerleave',()=>card.style.transform='')});
+</script></body></html>
